@@ -19,9 +19,9 @@ Gourmetise2026/
 
 ### 2.1. Prérequis
 
-- PHP 8.5.12
-- Composer 2.10.3
-- MySQL 8.4.3
+- PHP 8.5.12        -    8.4.28
+- Composer 2.10.3   -    2.8.8
+- MySQL 8.4.3       -    8.4.13
 
 ### 2.2. Configuration de la base de données
 
@@ -29,6 +29,7 @@ Dans le fichier `.env`, configurer la connexion à la base de données :
 
 ```
 DATABASE_URL="mysql://gourmetise:Soleil@@127.0.0.1:3306/gourmetise_db?serverVersion=8.4.3&charset=utf8mb4"
+    type de connection    nom :    mdp    : Host : Port/ nom de la base  
 ```
 
 Adapter les paramètres de connexion si nécessaire (identifiants, mot de passe, adresse du serveur et port)
