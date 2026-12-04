@@ -60,3 +60,7 @@ php -S 127.0.0.1:8000 -t public
 L'API est alors accessible à l'adresse :
 
 http://127.0.0.1:8000
+
+### 3. Trello du projet
+
+https://trello.com/b/bDZATMTZ/modele-kanban-gourmetise
