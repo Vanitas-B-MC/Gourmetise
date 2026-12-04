@@ -28,7 +28,7 @@ Gourmetise2026/
 Dans le fichier `.env`, configurer la connexion à la base de données :
 
 ```
-DATABASE_URL="mysql://root:@127.0.0.1:3306/gourmetise_db?serverVersion=8.4.3&charset=utf8mb4"
+DATABASE_URL="mysql://gourmetise:Soleil@@127.0.0.1:3306/gourmetise_db?serverVersion=8.4.3&charset=utf8mb4"
 ```
 
 Adapter les paramètres de connexion si nécessaire (identifiants, mot de passe, adresse du serveur et port)
